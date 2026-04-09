@@ -1,0 +1,53 @@
+# 📦 requirements.txt
+
+fastapi==0.135.3
+uvicorn==0.44.0
+
+# WebSockets / Real-time
+
+python-socketio[asgi]==5.16.1
+
+# Database
+
+mysql-connector-python==9.6.0
+sqlalchemy==2.0.49
+
+# Authentication & Security
+
+python-jose[cryptography]==3.3.0
+passlib[bcrypt]==1.7.4
+bcrypt==4.0.1   # 🔥 fixed version (important)
+
+# Environment Variables
+
+python-dotenv==1.2.2
+
+# File Handling
+
+python-multipart==0.0.9
+PyPDF2==3.0.1
+python-docx==1.1.2
+python-pptx==0.6.23
+
+# AI / ML
+
+transformers==4.36.2
+torch==2.11.0
+
+# Data Processing
+
+pandas==2.2.2
+numpy==2.4.4
+
+# OCR (optional but used)
+
+pytesseract==0.3.10
+Pillow==10.3.0
+
+# HTTP Requests
+
+requests==2.33.1
+
+# Utilities
+
+typing-extensions==4.15.0
